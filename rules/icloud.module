@@ -3,9 +3,8 @@
 
 [Rule]
 
-DOMAIN,www-cdn.icloud.com.akadns.net,DIRECT
-DOMAIN-SUFFIX,applemx-icloud.com,DIRECT
-DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,icloudbox.net,DIRECT
+DOMAIN-SUFFIX,myicloud.net,DIRECT
 DOMAIN-SUFFIX,icloud-isupport.com,DIRECT
 DOMAIN-SUFFIX,icloud-sandbox.com,DIRECT
 DOMAIN-SUFFIX,icloud.ch,DIRECT
@@ -28,9 +27,9 @@ DOMAIN-SUFFIX,icloud.si,DIRECT
 DOMAIN-SUFFIX,icloud.sk,DIRECT
 DOMAIN-SUFFIX,icloud.vn,DIRECT
 DOMAIN-SUFFIX,icloudads.net,DIRECT
-DOMAIN-SUFFIX,icloudbox.net,DIRECT
-DOMAIN-SUFFIX,icloudbrowser.net,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
 DOMAIN-SUFFIX,icloude.com,DIRECT
+DOMAIN-SUFFIX,applemx-icloud.com,DIRECT
 DOMAIN-SUFFIX,icloudhome.com,DIRECT
 DOMAIN-SUFFIX,icloudmail.net,DIRECT
 DOMAIN-SUFFIX,icloudmusic.net,DIRECT
@@ -45,9 +44,11 @@ DOMAIN-SUFFIX,icloudsecure.net,DIRECT
 DOMAIN-SUFFIX,icloudsetup.com,DIRECT
 DOMAIN-SUFFIX,ios-icloud.com,DIRECT
 DOMAIN-SUFFIX,me.com,DIRECT
-DOMAIN-SUFFIX,myicloud.net,DIRECT
+DOMAIN-SUFFIX,icloudbrowser.net,DIRECT
 DOMAIN-SUFFIX,mylcloud.net,DIRECT
 DOMAIN-SUFFIX,wwwicloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.akadns.net,DIRECT
+DOMAIN-SUFFIX,icloud.com.edgekey.net,DIRECT
 DOMAIN-SUFFIX,apple-icloud.cn,DIRECT
 DOMAIN-SUFFIX,appleicloud.cn,DIRECT
 DOMAIN-SUFFIX,icloud-apple.cn,DIRECT
